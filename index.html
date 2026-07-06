@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>城市清障弹球</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-panel" aria-label="城市清障弹球小游戏">
+        <div class="board-wrap">
+          <canvas id="gameCanvas" width="375" height="812" aria-label="游戏画布"></canvas>
+          <div id="message" class="message is-visible">
+            <strong>移动选择角度</strong>
+            <span>点击棋盘发射</span>
+          </div>
+        </div>
+        <div class="score-console" aria-live="polite">
+          <div class="score-copy">
+            <span>总得分</span>
+            <b id="scoreValue">0</b>
+            <small><i aria-hidden="true">⚑</i> 回合 <strong id="roundValue">1</strong><em></em><strong id="ballValue">3</strong> 球</small>
+          </div>
+          <div class="console-actions">
+            <button id="restartButton" class="icon-button" type="button" aria-label="重新开始">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7.1 7.1A7 7 0 1 1 5 12H2.8a9.2 9.2 0 1 0 2.7-6.5L3 3v7h7L7.1 7.1Z" />
+              </svg>
+            </button>
+            <button id="speedButton" class="speed-button" type="button" aria-pressed="false" aria-label="切换二倍速">1x</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./game.js"></script>
+  </body>
+</html>
